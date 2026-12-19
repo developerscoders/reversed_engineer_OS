@@ -1,6 +1,0 @@
-add_executable(laptop_native src/main.cpp src/cpu.cpp src/topology.cpp)
-target_include_directories(laptop_native PRIVATE include)
-target_compile_features(laptop_native PRIVATE cxx_std_17)
-if(WIN32)
- target_compile_definitions(laptop_native PRIVATE UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
-endif()
